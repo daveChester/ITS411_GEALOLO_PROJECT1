@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "746563727016",
+    "project_id": "its411project2",
+    "storage_bucket": "its411project2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:746563727016:android:4bf787592308b23fac9c9d",
+        "android_client_info": {
+          "package_name": "com.chonggodev.its411_project1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxlY57VZKzcB0XJJRAxLdXs0BxCmazgB0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
